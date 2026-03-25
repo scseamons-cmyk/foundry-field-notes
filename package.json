@@ -1,0 +1,14 @@
+{
+  "name": "foundry-field-notes-bot",
+  "version": "1.0.0",
+  "description": "Telegram field notes bot for Foundry Electric",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^16.0.0",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
